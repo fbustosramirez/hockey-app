@@ -1,0 +1,50 @@
+npm verbose cli C:\Program Files\nodejs\node.exe C:\Users\fbust\AppData\Roaming\npm\node_modules\npm\bin\npm-cli.js
+npm info using npm@11.6.2
+npm info using node@v22.20.0
+npm verbose title npm install
+npm verbose argv "install" "--loglevel" "verbose"
+npm verbose logfile logs-max:10 dir:C:\Users\fbust\AppData\Local\npm-cache\_logs\2026-04-20T02_06_14_959Z-
+npm verbose logfile C:\Users\fbust\AppData\Local\npm-cache\_logs\2026-04-20T02_06_14_959Z-debug-0.log
+npm http fetch GET 200 https://registry.npmjs.org/fsevents 442ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/date-fns 68ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/lodash 231ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/rxjs 47ms (cache revalidated)
+npm http cache rxjs@https://registry.npmjs.org/rxjs/-/rxjs-7.8.2.tgz 0ms (cache hit)
+npm http cache lodash@https://registry.npmjs.org/lodash/-/lodash-4.18.1.tgz 0ms (cache hit)
+npm http cache date-fns@https://registry.npmjs.org/date-fns/-/date-fns-2.30.0.tgz 0ms (cache hit)
+npm http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 1400ms
+npm http fetch GET 200 https://registry.npmjs.org/semver 1725ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/tree-kill 1812ms (cache miss)
+npm http cache https://registry.npmjs.org/semver/-/semver-7.7.4.tgz 99ms (cache hit)
+npm http cache https://registry.npmjs.org/tree-kill/-/tree-kill-1.2.2.tgz 123ms (cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/concurrently 1999ms (cache miss)
+npm http cache https://registry.npmjs.org/concurrently/-/concurrently-8.2.2.tgz 130ms (cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/nodemon 2180ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/touch 2383ms (cache miss)
+npm http cache https://registry.npmjs.org/nodemon/-/nodemon-3.1.14.tgz 117ms (cache hit)
+npm http cache https://registry.npmjs.org/touch/-/touch-3.1.1.tgz 50ms (cache hit)
+npm warn cleanup Failed to remove some directories [
+npm warn cleanup   [
+npm warn cleanup     '\\\\?\\C:\\Users\\fbust\\OneDrive\\Desktop\\Hockey VScode\\node_modules\\concurrently',
+npm warn cleanup     [Error: EPERM: operation not permitted, rmdir 'C:\Users\fbust\OneDrive\Desktop\Hockey VScode\node_modules\concurrently\node_modules\date-fns'] {
+npm warn cleanup       errno: -4048,
+npm warn cleanup       code: 'EPERM',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: 'C:\\Users\\fbust\\OneDrive\\Desktop\\Hockey VScode\\node_modules\\concurrently\\node_modules\\date-fns'
+npm warn cleanup     }
+npm warn cleanup   ]
+npm warn cleanup ]
+npm verbose stack Error: process terminated
+npm verbose stack     at C:\Users\fbust\AppData\Roaming\npm\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\reify.js:282:39
+npm verbose stack     at process.<anonymous> (C:\Users\fbust\AppData\Roaming\npm\node_modules\npm\node_modules\@npmcli\arborist\lib\signal-handling.js:53:5)
+npm verbose stack     at process.emit (node:events:519:28)
+npm error process terminated
+npm error signal SIGINT
+npm verbose cwd C:\Users\fbust\OneDrive\Desktop\Hockey VScode
+npm verbose os Windows_NT 10.0.19045
+npm verbose node v22.20.0
+npm verbose npm  v11.6.2
+npm verbose exit 1
+npm verbose code 1
+npm error A complete log of this run can be found in: C:\Users\fbust\AppData\Local\npm-cache\_logs\2026-04-20T02_06_14_959Z-debug-0.log
+Terminate batch job (Y/N)? 

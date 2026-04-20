@@ -1,0 +1,29 @@
+npm verbose cli C:\Program Files\nodejs\node.exe C:\Users\fbust\AppData\Roaming\npm\node_modules\npm\bin\npm-cli.js
+npm info using npm@11.6.2
+npm info using node@v22.20.0
+npm verbose title npm install
+npm verbose argv "install" "--loglevel" "verbose"
+npm verbose logfile logs-max:10 dir:C:\Users\fbust\AppData\Local\npm-cache\_logs\2026-04-20T01_49_44_581Z-
+npm verbose logfile C:\Users\fbust\AppData\Local\npm-cache\_logs\2026-04-20T01_49_44_581Z-debug-0.log
+npm http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 636ms
+npm http fetch GET 200 https://registry.npmjs.org/vite 90ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/esbuild 326ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/@vitejs%2fplugin-react 183ms (cache revalidated)
+
+up to date, audited 64 packages in 4s
+
+7 packages are looking for funding
+  run `npm fund` for details
+
+2 moderate severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+npm verbose cwd C:\Users\fbust\OneDrive\Desktop\Hockey VScode\frontend
+npm verbose os Windows_NT 10.0.19045
+npm verbose node v22.20.0
+npm verbose npm  v11.6.2
+npm verbose exit 0
+npm info ok

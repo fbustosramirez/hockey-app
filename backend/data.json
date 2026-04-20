@@ -1,0 +1,57 @@
+{
+  "teamName": "OLD NEWLANDERS",
+  "matchHistory": [
+    {
+      "id": 1776653935471,
+      "opponent": "HGF",
+      "ourGoals": [
+        "#4"
+      ],
+      "opponentGoals": [
+        "#9"
+      ],
+      "saves": 4,
+      "startTime": "2026-04-20T02:58:17.953Z",
+      "endTime": "2026-04-20T02:58:55.463Z",
+      "dateString": "19/4/2026"
+    }
+  ],
+  "athletes": [
+    {
+      "id": 1,
+      "jerseyNumber": "10",
+      "rut": "21.555.019-K",
+      "name": "Nova Vance",
+      "birthDate": "2980-05-14",
+      "phone": "NX-555-019",
+      "emergencyName": "Mireya Vance",
+      "emergencyPhone": "NX-555-020",
+      "clinic": "BioMed Central Tier 1",
+      "medications": "Ninguno",
+      "conditions": "Ninguna",
+      "performance": "Élite (98%)",
+      "attendance": "100%"
+    },
+    {
+      "id": 2,
+      "jerseyNumber": "07",
+      "rut": "22.444.882-1",
+      "name": "Lyra Rax",
+      "birthDate": "2978-11-03",
+      "phone": "NX-555-882",
+      "emergencyName": "Talon Rax",
+      "emergencyPhone": "NX-555-883",
+      "clinic": "TraumaCorp Sector 4",
+      "medications": "Estabilizador de plasma",
+      "conditions": "Asma inducido por gravedad",
+      "performance": "Avanzado (85%)",
+      "attendance": "88%"
+    }
+  ],
+  "dashboard": {
+    "pulse": 115,
+    "syncLevel": 96.8,
+    "energy": 89.2,
+    "lastAdvice": "Mantén la intensidad y confía en la sincronización del equipo."
+  }
+}
